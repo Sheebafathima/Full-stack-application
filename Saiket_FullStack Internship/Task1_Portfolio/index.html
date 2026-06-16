@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+   <h1 id="home">Welcome to My Portfolio</h1>
+
+    <h2 id="about">About Me</h2>
+    <p>
+Hello! I am Lamiya, a passionate Computer Science student interested in
+Full Stack Development, Web Technologies, and Software Development.
+I enjoy building responsive websites and real-world applications.
+</p>
+    <h2>Projects</h2>
+
+    <div class="project-card">
+    <h3>Library Management System</h3>
+    <p>Java-based system for managing books and students.</p>
+</div>
+
+<div class="project-card">
+    <h3>Travel Agency Management System</h3>
+    <p>Booking and package management application.</p>
+</div>
+
+<div class="project-card">
+    <h3>Smart Bus Tracking System</h3>
+    <p>GPS-based real-time bus tracking project.</p>
+</div>
+
+    <h2 id="contact">Contact Me</h2>
+
+    <form onsubmit="return validateForm()">
+
+        <input type="text" id="name" placeholder="Enter Name">
+        <br><br>
+
+        <input type="email" id="email" placeholder="Enter Email">
+        <br><br>
+
+        <textarea id="message" placeholder="Enter Message"></textarea>
+        <br><br>
+
+        <button type="submit">Send</button>
+
+    </form>
+
+    <script src="script.js"></script>
+    <footer>
+    <p>© 2026 Lamiya | Full Stack Developer</p>
+</footer>
+
+</body>
+</html>
